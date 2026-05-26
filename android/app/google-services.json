@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "504830347253",
+    "project_id": "quickquoteai-acd99",
+    "storage_bucket": "quickquoteai-acd99.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:504830347253:android:b39055bb6fa5a5ad6e42bc",
+        "android_client_info": {
+          "package_name": "com.example.quick_quote_ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "504830347253-m917v1ndumruccms4oaa916amfe6v5sl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.quick_quote_ai",
+            "certificate_hash": "44efbee31a4aee8053ed3a4d637ecf4f36faae0f"
+          }
+        },
+        {
+          "client_id": "504830347253-a5siidir4apdkjc6qtcnil2c96c14g4f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6UYNM1CKeWn71UK70a0Qv3jYqp5UtDtU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "504830347253-a5siidir4apdkjc6qtcnil2c96c14g4f.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "504830347253-d0ct18ptludsf6v3u1mk37gjqsa33a0j.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.quickQuoteAi"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
